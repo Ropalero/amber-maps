@@ -36,6 +36,23 @@
    ]
   },
   {
+   "id": "eu",
+   "name_sk": "Európa – prehľad",
+   "name_en": "Europe – overview",
+   "about_sk": "mapa a terén celej Európy (VFR aj IFR), detail cez internet",
+   "about_en": "map and terrain of all Europe (VFR and IFR), detail online",
+   "version": "2026-12-14",
+   "url": "https://github.com/Ropalero/amber-maps/releases/download/maps-2026-12-14/eu.mbtiles",
+   "size": 1451626496,
+   "sha256": "0b18d312d3c5ccbd101f7decb59c5c864894ee518d50f85e88cf05e9cf6e4d85",
+   "bbox": [
+    34.0,
+    71.5,
+    -11.0,
+    34.0
+   ]
+  },
+  {
    "id": "pltatry",
    "name_sk": "Poľsko – Tatry a Malopoľsko",
    "name_en": "Poland – Tatras and Lesser Poland",
