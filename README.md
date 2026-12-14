@@ -9,6 +9,7 @@ Balíky máp pre bezplatnú aplikáciu **Amber Pilot**. Aplikácia si ich stiahn
 |---|---|
 | `skcz` | Slovakia + Czechia: 3D terrain (zoom 0–11), openAIP airspace chart (zoom 5–11) |
 | `sk` | Slovakia: the same, smaller |
+| `pltatry` | Poland – Tatras and Lesser Poland (Kraków, Zakopane, Nowy Sącz): the same |
 
 `maps.json` lists the current packages (version, size, sha256). Each package is a SQLite file (`tiles(k, d)`, `metadata(name, value)`).
 
