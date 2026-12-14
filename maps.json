@@ -1,4 +1,39 @@
 {
  "format": 1,
- "packs": []
+ "packs": [
+  {
+   "id": "sk",
+   "name_sk": "Slovensko",
+   "name_en": "Slovakia",
+   "about_sk": "mapa, terén 3D, vzdušné priestory",
+   "about_en": "map, 3D terrain, airspaces",
+   "version": "2026-12-14",
+   "url": "https://github.com/Ropalero/amber-maps/releases/download/maps-2026-12-14/sk.mbtiles",
+   "size": 407392256,
+   "sha256": "baa9c232983f07602dba49bd6f165bf166926fb2417d3c513080f4dbf74692c4",
+   "bbox": [
+    47.6,
+    49.75,
+    16.7,
+    22.7
+   ]
+  },
+  {
+   "id": "skcz",
+   "name_sk": "Slovensko + Česko",
+   "name_en": "Slovakia + Czechia",
+   "about_sk": "mapa, terén 3D, vzdušné priestory",
+   "about_en": "map, 3D terrain, airspaces",
+   "version": "2026-12-14",
+   "url": "https://github.com/Ropalero/amber-maps/releases/download/maps-2026-12-14/skcz.mbtiles",
+   "size": 1422786560,
+   "sha256": "76acb180f00ede018279957a1e62459f7f214b559374c0767a49a4cb2338349a",
+   "bbox": [
+    47.6,
+    51.2,
+    11.9,
+    22.7
+   ]
+  }
+ ]
 }
